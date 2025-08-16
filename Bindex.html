@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enasta Mat</title>
+  <link rel="icon" type="image/png" href="/images/logo (2).png">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white font-sans">
+
+  <!-- Header -->
+  <header class="flex flex-col sm:flex-row items-center justify-between px-6 py-4">
+    <!-- Logo -->
+    <div class="flex items-center">
+      <img src="/images/logo (2).png" alt="Enasta Mat logo" class="h-12 w-auto">
+    </div>
+
+    <!-- Navigation -->
+    <nav class="flex space-x-6 mt-4 sm:mt-0">
+      <a href="#" class="text-black font-medium">Kontakt</a>
+      <a href="#" class="text-black font-medium">Meny</a>
+      <a href="#" class="border-2 border-red-600 text-red-600 rounded-full px-4 py-1 font-medium hover:bg-red-50">Boka oss</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+   <!-- Hero Section -->
+<section class="relative sm:flex sm:flex-row sm:justify-between sm:items-center px-6 py-12 gap-8">
+  
+  <!-- Background image for mobile -->
+  <div class="absolute inset-0 sm:static sm:w-[500px] sm:h-[450px] z-0">
+    <img src="https://i.pinimg.com/1200x/b0/f2/27/b0f227f708b821a64c5da9c9692e6451.jpg" 
+         alt="Foodtruck" 
+         class="w-full h-full object-cover rounded-none sm:rounded-[20px]">
+  </div>
+
+  <!-- Gradient overlay only on mobile -->
+  <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-black/70 to-transparent sm:hidden z-0"></div>
+
+  <!-- Text content -->
+  <div class="relative sm:static sm:max-w-md text-left text-white sm:text-black z-10 px-4 sm:px-0">
+    <h1 class="text-3xl sm:text-4xl font-extrabold leading-tight">Arabisk och<br>Persisk Foodtruck</h1>
+    <p class="mt-3">Billigt, gott och lokalt i Uppsala, vaksala Torg, Öppet för alla 09:00-23:00 varje dag (exkl söndag)</p>
+    <div class="mt-6 flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
+      <a href="#" class="bg-red-600 text-white px-6 py-2 rounded-full font-medium hover:bg-red-700">meny</a>
+      <a href="#" class="border border-red-600 text-red-600 bg-white sm:bg-transparent px-6 py-2 rounded-full font-medium hover:bg-red-50">Event bokning</a>
+    </div>
+  </div>
+</section>
+
+<!-- meny -->
+<main class="relative z-10 px-6 py-12">
+  <div class="titel text-[1.5rem] font-bold mb-4">Meny</div>
+
+  <!-- Första sektionen -->
+  <section>
+    <div class="meny-block-1">
+      <img 
+        src="/images/Namnlös design (1).png" 
+        alt="Meny" 
+        class="w-full h-auto rounded-lg"
+      >
+    </div>
+  </section>
+</main>
+
+
+
+
+
+
+</body>
+
+
+
+</html>
